@@ -1,0 +1,14 @@
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Node.js dependencies (if you ever use Node/React)
+node_modules/
+
+# Logs
+*.log
+
+# Environment / secret keys
+.env
+.env.local
+.env.*.local
